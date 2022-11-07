@@ -1,4 +1,4 @@
-### The theme is still to be determined but the beginning idea is an Egyptian theme or just general desert with temples. 
+### The theme based upon the Valley of the Kings in Egypt. 
 ***
 **What happened here recently?**
 > Recently a pyramid has been opened releasing the long sealed spirits from within. 
