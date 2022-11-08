@@ -1,1 +1,1 @@
-Welcome to the Singleplayer_Map wiki!
+Welcome to the Valley of Kings wiki!
