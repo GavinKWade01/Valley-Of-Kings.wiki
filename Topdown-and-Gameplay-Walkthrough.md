@@ -20,6 +20,8 @@ Ramses Wrath is the first section of the level.
 The Tomb of Siptah is the final room in the map. 
 1. This room starts with the player encountering a few Spawn as well as an Ogre. 
 2. Upon either fighting those or attempting to move into the room further the player can trigger two ranged enemies, Scrags, as well as another Ogre. This room uses a more open and compact room with a lot of enemies. 
-3. As it is the last room and a tomb to a long passed pharaoh there are still active traps, the black button. The button will open two rooms containing more enemies as well as health and ammunition. This encounter is purely to enforce the idea of these all being trapped by the pharaohs from times past. 
+3. As it is the last room and a tomb to a long passed pharaoh there are still active traps, the black button. 
+4. Upon pressing the button the player opens two hidden doors releasing two Grunts and Spawns, an Ogre, and Scrag. 
+5. The player can skip this fight if they grab the gold key and leave. 
 
 ![TombOfSiptah](https://user-images.githubusercontent.com/94082783/202025733-81476f8e-f405-437e-9e5b-7d2f85651777.PNG)
