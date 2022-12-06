@@ -3,10 +3,9 @@ The enemies within the level are the shown below as well as their role and purpo
 ## Swarmer
 A small, close-range enemy with low hit points. Good in swarms.
 
-The [Spawn](https://quake.fandom.com/wiki/Spawn) enemy was chosen to fulfill this role.
+The [Rottweiler](https://quake.fandom.com/wiki/Rottweiler) enemy was chosen to fulfill this role.
 
-![Spawn](https://user-images.githubusercontent.com/94082783/200226928-1c0fd4c5-0e07-499a-9354-43ffa36245a0.png)
-
+![Rottweiler3](https://user-images.githubusercontent.com/94082783/205988006-60bf3e7f-96ce-4820-aa91-81ec6d0117fa.PNG)
 ***
 ## Ranged
 An enemy that stands still and shoots at the player.
@@ -14,8 +13,6 @@ An enemy that stands still and shoots at the player.
 The [Scrag](https://quake.fandom.com/wiki/Scrag) was chosen to fulfill this roll. 
 
 ![Scrag](https://user-images.githubusercontent.com/94082783/200229703-6f3a259c-92f7-4966-870d-4deff2d65323.png)
-
-
 ***
 ## Melee
 An enemy that runs up close and attacks the player with a weapon.
