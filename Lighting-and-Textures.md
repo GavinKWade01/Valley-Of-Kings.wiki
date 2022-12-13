@@ -9,6 +9,15 @@ While creating this I had to make it so that the player had feedback from the bu
 The large tomb here is made to be more grand as if it was a more well respected or loved pharaohs tomb, to encapsulate that I had put it further into the level so that there were more enemies acting as the guards of the tomb. 
 
 ![RoyalTomb_VOK](https://user-images.githubusercontent.com/94082783/207231901-e6f6e2ed-557c-4348-ac4d-ecf65bf6b09f.PNG)
+
+### Lighting
 ***
-###Lighting
-***
+While lighting the map it felt right to make a slightly darker map to fill in the theme of the map. Building the lighting into the theme went hand in hand with making the skybox match the more moody lighting throughout the map. Wanting to keep the lighting true to the theme I had used mostly torches for the lighting, the majority of this was done with adjusting the light values for each one. The exceptions to this was to fix small lighting errors with hard corners, angles, and the sand dunes. 
+
+This is the starting point of the greybox before sculpting the dunes or adding textures and lighting.
+
+![ValleyOfKings_Greybox](https://user-images.githubusercontent.com/94082783/207233244-f8496830-4fce-4eb4-b599-aba67c5757b2.jpg)
+
+Here is the finished version of the starting area with the textures and lighting. 
+
+![Start_VOK](https://user-images.githubusercontent.com/94082783/207233444-dae5329d-d747-4d43-8ba2-b9281dc45a70.PNG)
